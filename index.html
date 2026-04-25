@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="form-container">
+  <h2>User Information Form</h2>
+
+  <input type="text" id="name" placeholder="Full Name" required>
+  <input type="email" id="email" placeholder="Email Address" required>
+  <input type="number" id="age" placeholder="Age" required>
+  <input type="text" id="address" placeholder="Address" required>
+
+  <select id="gender" required>
+    <option value="">Select Gender</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+  </select>
+
+  <textarea id="message" placeholder="Your Message" rows="4" required></textarea>
+
+  <button id="submitBtn" onclick="sendEmail()">Submit</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+  
+
+</body>
+</html>
